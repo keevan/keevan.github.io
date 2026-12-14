@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Kevin Pham">
+  <!-- Editable source for the site logo/favicon. The build (layouts/partials/favicons.html) swaps these two
+       default colours for the light and dark theme colours, so keep them as the only literal colours here. -->
+  <circle cx="256" cy="256" r="256" fill="#2f5d3a"/>
+  <path fill="#f7f0e0" d="M390 121 303 192 219 247 248 199 294 138 249 93 205 153 164 216 82 363 129 406 172 323 197 282 234 354 275 419 332 383 266 284 361 226 430 167Z"/>
+</svg>
